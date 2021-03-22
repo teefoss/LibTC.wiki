@@ -1,4 +1,4 @@
-**Function** &emsp; Refresh screen.
+**Function** &emsp; Refresh screen and input buffers.
 
 **Syntax** &emsp; `void refresh(void);`
 
