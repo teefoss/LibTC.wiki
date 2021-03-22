@@ -19,11 +19,12 @@ int main()
 {
     while (1)
     {
-        clrscr();
-
-        int mx = mousex();
-        if ( mx < 50 )
-            cprintf("mouse x: %d", mx);
+        int mb = getmouse();
+        if ( mb == BUTTON_LEFT )
+        {
+            clrscr();
+            cprintf("mouse location: %d, %d", mousex(), mousey());
+        }
 
         refresh();
     }
