@@ -9,7 +9,7 @@
 **See also** &emsp; `quitdos`
 
 ## Remarks
-`initdos` initializes LibDOS. This should usually be called at the start of the program after any initialization options, such as `setscreensize`.
+`initdos` initializes LibDOS. This should usually be called at the start of the program after any initialization options.
 
 ## Example
 ```c
