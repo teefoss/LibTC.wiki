@@ -6,6 +6,8 @@
 
 **Return value*** &emsp; None.
 
+**See also** `sleep`
+
 ## Remarks
 
 With a call to `delay`, the current program is suspended from execution for the number of milliseconds specified by the argument `milliseconds`.
