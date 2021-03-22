@@ -1,7 +1,11 @@
 **Function** &emsp; Positions cursor in text window.
+
 **Syntax** &emsp; `void gotoxy(int x, int y);`
+
 **Prototype in** &emsp; conio.h
+
 **Return value** &emsp; None.
+
 **See also** &emsp; `wherex` `wherey` `window`
 
 ## Remarks
