@@ -62,9 +62,9 @@ int main()
         }
 
         setcolor(LIGHTBLUE);
-        circle(64, 64, 48); /* draw a light blue circle at (64, 64) with radius 48.
+        circle(64, 64, 48); /* draw a light blue circle at (64, 64) with radius 48. */
 
-        refresh(); /* make any changes appear
+        refresh(); /* make any changes appear */
     }
 }
 ```
