@@ -2,7 +2,7 @@ Welcome to the LibDOS wiki!
 
 ## How to Install
 
-LibDOS uses SDL2, which needs to be installed. See [https://www.libsdl.org/download-2.0.php]. On Mac, the easiest way to get SDL2 is to use [Homebrew](https://brew.sh) and type at the commend line: `brew install sdl2`
+LibDOS uses SDL2, which needs to be installed. See [www.libsdl.org/download-2.0](https://www.libsdl.org/download-2.0.php). On Mac, the easiest way to get SDL2 is to use [Homebrew](https://brew.sh) and type at the commend line: `brew install sdl2`
 
 ### Linux and Mac
 
