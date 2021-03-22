@@ -8,7 +8,9 @@
 
 ## Remarks
 
-Call `refresh` to display any visual changes, such as text printed with `cprintf', and to update the keyboard and mouse input buffers. Typically, `refresh` should be called once in your program loop. `refresh` limits the speed of your program to 60 FPS.
+Call `refresh` to display any visual changes, such as text printed with `cprintf`, and to update the keyboard and mouse input buffers. Typically, `refresh` should be called once in your program loop.
+
+`refresh` limits the speed of your program to 60 FPS as well as checks for and handles quit events, like the window's close button being pressed.
 
 ## Example
 
