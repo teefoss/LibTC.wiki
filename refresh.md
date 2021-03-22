@@ -1,0 +1,29 @@
+**Function** &emsp; Refresh screen.
+
+**Syntax** &emsp; `void refresh(void);`
+
+**Prototype in** &emsp; dos.h
+
+**Return value** &emsp; None.
+
+## Remarks
+
+Call `refresh` to display any visual changes, such as text printed with `cprintf', and to update the keyboard and mouse input buffers. Typically, `refresh` should be called once in your program loop. `refresh` limits the speed of your program to 60 FPS.
+
+## Example
+
+```c
+int main()
+{
+    while (1)
+    {
+        clrscr();
+
+        int mx = mousex();
+        if ( mx < 50 )
+            cprintf("mouse x: %d", mx);
+
+        refresh();
+    }
+}
+```
