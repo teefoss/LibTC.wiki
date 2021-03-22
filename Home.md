@@ -8,7 +8,7 @@ LibDOS uses SDL2, which needs to be installed. See [www.libsdl.org/download-2.0]
 
 In a location of your choosing, at the command line, type: 
 
-`git clone https://github.com/xiphiasnonus/LibDOS.git`
+`git clone https://github.com/teefoss/LibDOS.git`
 
 In the directory that's created (called `LibDOS`), type: 
 
