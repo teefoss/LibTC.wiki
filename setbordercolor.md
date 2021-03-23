@@ -6,7 +6,7 @@
 
 **Return value** &emsp; None.
 
-**See also** &emsp; [`getbordercolor`]() [`setbordersize`]()
+**See also** &emsp; [`getbordercolor`](https://github.com/teefoss/LibDOS/wiki/getbordercolor/) [`setbordersize`](https://github.com/teefoss/LibDOS/wiki/setbordersize/)
 
 ## Remarks
 
