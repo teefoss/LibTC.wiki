@@ -11,6 +11,7 @@ Name | Value
 Function Name | Description
 ---|---
 [`delay`](https://github.com/teefoss/LibDOS/wiki/delay) | Suspend program execution for interval (milliseconds).
+[`getbordercolor`](https://github.com/teefoss/LibDOS/wiki/getbordercolor) | Get the current border color.
 [`initdos`](https://github.com/teefoss/LibDOS/wiki/initdos) | Initialize LibDOS.
 [`quitdos`](https://github.com/teefoss/LibDOS/wiki/quitdos) | Shut down LibDOS.
 [`randomize`](https://github.com/teefoss/LibDOS/wiki/randomize) | Initialize random number generator.
