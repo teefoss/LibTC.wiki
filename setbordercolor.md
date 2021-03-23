@@ -10,4 +10,4 @@
 
 ## Remarks
 
-`setbordercolor` sets the border that surrounds the console area to specified color, which can range from 0 to 15. The default border color is 0 (black).
+`setbordercolor` sets the border that surrounds the console area to the specified color, which can range from 0 to 15. The default border color is 0 (black).
