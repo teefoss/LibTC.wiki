@@ -15,7 +15,7 @@ Function Name | Description
 [`quitdos`](https://github.com/teefoss/LibDOS/wiki/quitdos) | Shut down LibDOS.
 [`randomize`](https://github.com/teefoss/LibDOS/wiki/randomize) | Initialize random number generator.
 [`refresh`](https://github.com/teefoss/LibDOS/wiki/refresh) | Refresh the screen and update input buffers.
-[`setbordercolor`](https://github.com/teefoss/LibDOS/wiki/setbordercolor) | Change the color of the console border.
+[`setbordercolor`](https://github.com/teefoss/LibDOS/wiki/setbordercolor) | Set the color of the console border.
 [`setbordersize`]() | Set the size of the console border.
 [`setcursor`]() | Set visual appearance of the cursor.
 [`setname`]() | Set the program window's title.
