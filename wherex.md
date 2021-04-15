@@ -9,7 +9,7 @@
 **See also** `gettextinfo`, `gotoxy`, `wherey`
 
 ## Remarks
-`wherex` returns the **x**-coordinate of the current cursor position (within the current text window).
+`wherex` returns the *x*-coordinate of the current cursor position (within the current text window).
 
 ## Example
 ```c
