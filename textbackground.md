@@ -1,4 +1,4 @@
-**Function** &emsp; textbackground
+**Function** &emsp; Selects new text background color
 
 **Syntax** &emsp; `void textbackground(int newcolor);`
 
